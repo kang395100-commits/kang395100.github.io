@@ -491,4 +491,5 @@ td.num{white-space:nowrap}
 }
 
 /* Ver 1.5 — second video link (Bilibili) */
-.video-link a+a{margin-left:20px}
+.video-link a.bili-link{display:table;margin-top:14px;font-size:20px;font-weight:700;color:#d1242f;text-decoration-color:#d1242f}
+.video-link a.bili-link:hover{color:#a40e26}
