@@ -489,3 +489,6 @@ td.num{white-space:nowrap}
   .hero-m img{display:block;width:100%;aspect-ratio:2/1;object-fit:cover;object-position:50% 55%;border-radius:12px}
   .hero-m figcaption{font-size:12px;color:#9fb0b9;margin-top:8px}
 }
+
+/* Ver 1.5 — second video link (Bilibili) */
+.video-link a+a{margin-left:20px}
