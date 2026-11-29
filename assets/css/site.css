@@ -470,3 +470,9 @@ h1,h2{font-weight:900}
 }
 thead th,tbody th{white-space:normal}
 td.num{white-space:nowrap}
+
+/* visit counter (home footer) */
+.ft .vc{display:inline-block}
+.ft .vc[hidden]{display:none}
+.ft .vc::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#f2b45a;margin-right:8px;vertical-align:2px}
+.ft .vc b{font-variant-numeric:tabular-nums;letter-spacing:.02em}
