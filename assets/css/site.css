@@ -562,3 +562,27 @@ img,video,iframe,svg{max-width:100%}
   .hero h1{font-size:25px}
   .ph h1{font-size:27px}
 }
+
+/* Ver 1.9 — phones and tablets: menu always visible as a second row
+   under the logo and language switch (no hamburger button). */
+@media (max-width:960px){
+  .menu-btn{display:none !important}
+  .hd .wrap,.hd.open .wrap{flex-wrap:wrap;gap:0 12px;padding-top:8px;padding-bottom:0}
+  .brand{margin-right:auto}
+  .lang{order:2}
+  .nav,.hd.open .nav{display:flex;order:4;width:100%;flex-direction:row;gap:0;margin:8px 0 0;padding:0;
+    border-top:1px solid rgba(255,255,255,.12);overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{flex:1 0 auto;text-align:center;white-space:nowrap;padding:11px 12px;font-size:15px;border-bottom:0;border-radius:0}
+  .nav a[aria-current="page"]{box-shadow:inset 0 -3px 0 #f2b45a}
+  .nav.more{-webkit-mask-image:linear-gradient(90deg,#000 82%,transparent);mask-image:linear-gradient(90deg,#000 82%,transparent)}
+  .nav.more-l{-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%);mask-image:linear-gradient(90deg,transparent,#000 18%)}
+  .nav.more.more-l{-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(90deg,transparent,#000 18%,#000 82%,transparent)}
+}
+@media (max-width:480px){
+  .nav a{padding:11px 8px;font-size:14.5px}
+}
+@media (max-width:360px){
+  .hd .wrap,.hd.open .wrap{padding-left:10px;padding-right:10px}
+  .nav a{padding:10px 9px;font-size:14px}
+}
