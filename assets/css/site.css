@@ -582,6 +582,12 @@ img,video,iframe,svg{max-width:100%}
 @media (max-width:480px){
   .nav a{padding:11px 8px;font-size:14.5px}
 }
+/* short English menu labels on phones and tablets */
+.nav .ns{display:none}
+@media (max-width:960px){
+  .nav .nl{display:none}
+  .nav .ns{display:inline}
+}
 @media (max-width:360px){
   .hd .wrap,.hd.open .wrap{padding-left:10px;padding-right:10px}
   .nav a{padding:10px 9px;font-size:14px}
