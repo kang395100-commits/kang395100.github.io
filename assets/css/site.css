@@ -592,3 +592,10 @@ img,video,iframe,svg{max-width:100%}
   .hd .wrap,.hd.open .wrap{padding-left:10px;padding-right:10px}
   .nav a{padding:10px 9px;font-size:14px}
 }
+
+/* Ver 2.0: each language shows only its own company name. The English name is longer,
+   so on narrow PC widths let it wrap to two lines instead of pushing the menu out. */
+@media (min-width:961px) and (max-width:1140px){
+  .brand{flex:0 1 auto;min-width:0}
+  .brand b{max-width:190px;line-height:1.25}
+}
