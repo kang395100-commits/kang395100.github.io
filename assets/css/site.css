@@ -493,3 +493,72 @@ td.num{white-space:nowrap}
 /* Ver 1.5 — second video link (Bilibili) */
 .video-link a.bili-link{display:table;margin-top:14px;font-size:20px;font-weight:700;color:#d1242f;text-decoration-color:#d1242f}
 .video-link a.bili-link:hover{color:#a40e26}
+
+/* =====================================================================
+   Ver 1.8 — "tidy" design: same colours, fewer boxes and lines,
+   more white space, calmer type. Plus fit fixes for very narrow screens.
+   ===================================================================== */
+:root{--r:10px;--line:#e7e2da}
+body{line-height:1.8}
+h1,h2,.ph h1,.hero h1{font-weight:700;letter-spacing:-.025em}
+h3{font-weight:700}
+.sec{padding:clamp(56px,8vw,104px) 0}
+.sec h2{font-size:clamp(24px,2.6vw,34px);margin-bottom:14px}
+.sec .intro{margin-bottom:clamp(28px,3.5vw,44px);color:#5b666e}
+.note{color:#6b757c}
+/* cards: no outlines, light surface instead */
+.prod,.model,.tile,.cmp-row,.steps li,.faq details{border:0;box-shadow:none}
+.sec .prod,.sec .model,.sec .steps li,.sec .faq details,.sec .cmp-row{background:#fff}
+.sec.alt .prod,.sec.alt .model,.sec.alt .tw,.sec.alt .faq details,.sec.alt a.tile,.sec.alt .cmp-row,.sec.alt .steps li{background:#f7f5f1}
+.prod{border-top:3px solid var(--meso);border-radius:var(--r);padding:clamp(22px,3vw,34px)}
+.prod.eso{border-top-color:var(--eso-bar)}
+.prod h3{font-size:clamp(21px,2.2vw,25px)}
+.model{padding:clamp(20px,3vw,32px)}
+.tw{border:0;border-radius:var(--r)}
+thead th{background:transparent;color:#5b666e;font-size:13.5px;border-bottom:1.5px solid #1b2a33}
+th,td{border-bottom-color:var(--line)}
+.cmp{gap:10px}
+.cmp-row .k{background:transparent;color:#1b2a33}
+.cmp-row .old{border-right:0}
+.cmp-row .new{background:#eef5f7}
+.steps li::before{background:transparent;color:var(--meso);border:1.5px solid var(--meso)}
+/* key figures: bigger numbers, thinner rules */
+.facts{border-top:1px solid #1b2a33;border-bottom:0}
+.fact strong{font-size:clamp(28px,3vw,38px);font-weight:700}
+.fact em{color:#8a6a2f}
+.reasons{gap:clamp(24px,3vw,36px) clamp(28px,4vw,56px)}
+.reasons li{border-left-width:2px;padding-left:20px}
+/* summary card under the home hero */
+.mixcard .card{box-shadow:0 6px 24px rgba(14,24,30,.08);border-radius:14px}
+.mixcard .num{border-left-width:2px}
+.mixcard .num strong{font-weight:700}
+/* field photos: photo and caption, no box */
+.field figure{background:transparent;border-radius:0}
+.field img{border-radius:var(--r);height:auto;aspect-ratio:4/3}
+.field figcaption{padding:16px 2px 0}
+/* tiles and buttons */
+a.tile{border:1px solid var(--line)}
+.btn{font-weight:600}
+.docs figure{border:0}
+/* ---- fit everything to the screen ---- */
+img,video,iframe,svg{max-width:100%}
+.cols-2>*,.cols-3>*,.cols-4>*,.split>*,.field>*,.facts>*{min-width:0}
+.contact dd,.spec dd,.contact a{overflow-wrap:anywhere}
+.brand span{font-size:12px}
+@media (max-width:360px){
+  .wrap{padding:0 14px}
+  .hd .wrap{gap:6px;padding-left:10px;padding-right:10px;flex-wrap:nowrap}
+  .brand b{font-size:13px;max-width:110px}
+  .lang a{min-width:30px;padding:0 4px;font-size:12.5px}
+  .menu-btn{width:40px;height:40px;flex:none}
+  .hd.open .wrap{flex-wrap:wrap}
+  .tw th,.tw td{padding:10px 8px;font-size:14px}
+  .tw td.num{white-space:normal}
+  .fuelcol,.hero .fuelcol{width:calc(50% - 8px)}
+  .cols-fuel{gap:16px}
+  .lay{padding:4px 4px}
+  .lay b{font-size:14px}
+  .lay span{font-size:11.5px;overflow-wrap:anywhere}
+  .hero h1{font-size:25px}
+  .ph h1{font-size:27px}
+}
